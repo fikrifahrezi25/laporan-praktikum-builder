@@ -1,0 +1,10 @@
+# Laporan Praktikum Builder - Python Dependencies
+
+# Core document manipulation
+python-docx>=0.8.11
+
+# Image processing for screenshots
+Pillow>=9.0.0
+
+# Note: These are the only dependencies required for the generator script.
+# Both are lightweight and commonly available in Python environments.
